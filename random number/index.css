@@ -1,0 +1,29 @@
+.container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 20px;
+  flex-direction: column;
+  border-radius: 9px;
+  border: solid 0.5px black;
+  box-shadow: 0px 4px 16px 0px;
+  cursor: pointer;
+}
+.head {
+  color: #0b69ff;
+  font-weight: bold;
+}
+.Butto {
+  background-color: #0b69ff;
+  border-radius: 9px;
+  color: white;
+  width: 23%;
+  padding: 5px;
+  cursor: pointer;
+  border: none;
+}
+.update-phera {
+  color: #0b69ff;
+  font-size: 32px;
+  font-weight: 650;
+}
